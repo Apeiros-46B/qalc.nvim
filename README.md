@@ -52,6 +52,14 @@ Install using your preferred plugin manager (example for [lazy.nvim](https://git
 You can lazy load if you want (with `ft = 'qalc', cmd = 'Qalc'`) but most of
 the plugin loading is already deferred.
 
+If you don't use a plugin manager, build the plugin manually:
+
+```bash
+git clone https://github.com/Apeiros-46B/qalc.nvim.git
+cd qalc.nvim
+nvim --headless -u NONE -l build.lua
+```
+
 ### cmp integration
 
 Add `{ name = 'qalc' }` to your cmp sources.
@@ -68,6 +76,10 @@ to build the C++ backend:
     opts = {},
 }
 ```
+
+There's no proper derivation to package the plugin for fully-declarative nvim configs
+yet, this is just intended to be used with an impure nvim config on a Nix-enabled
+system.
 
 ## Usage
 
